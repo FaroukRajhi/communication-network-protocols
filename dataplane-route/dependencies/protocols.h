@@ -13,4 +13,8 @@ struct arp_header
     uint16_t hlen; /* hardware address length */
     uint16_t plen; /* protocol address length */
     uint16_t op; /* APR opcode (command)*/
+    uint8_t sha[6]; /* Sender hardware address*/
+    uint32_t spa; /* Sender IP address*/
+    uint8_t tha[6]; /* Target hardware address (MAC)*/
+    uint32_t tpa; /* Target IP Address*/
 }
